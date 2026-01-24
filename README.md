@@ -1,15 +1,15 @@
-#Anime Landing Page | HTML, CSS & JavaScript
+# Anime Landing Page | HTML, CSS & JavaScript
 
 A modern and visually appealing Anime Landing Page built using HTML, CSS, and JavaScript.
 This project showcases anime-themed design with smooth layout, responsive UI, and interactive elements.
 
-#Teach Stach
+# Teach Stach
 
 -HTML5 – Structure
 
 -CSS3 – Styling & Animations
 
-#Contributing
+# Contributing
 
 
 Contributions are welcome!
